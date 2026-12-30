@@ -1,0 +1,9 @@
+[build]
+  publish = "frontend"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/mediciones"
+  to = "/.netlify/functions/mediciones"
+  status = 200
+  force = true
